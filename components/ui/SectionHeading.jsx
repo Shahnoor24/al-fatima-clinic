@@ -1,0 +1,1 @@
+export default function SectionHeading({eyebrow,title,light}){return <div className="mb-12"><p className="text-xs uppercase tracking-[.3em] text-gold mb-4">{eyebrow}</p><h2 className={`font-serif text-4xl md:text-6xl leading-tight ${light?"text-white":"text-deep"}`}>{title}</h2></div>;}

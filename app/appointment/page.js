@@ -1,0 +1,1 @@
+import ContactSection from "@/components/sections/ContactSection";export const metadata={title:"Appointment Request"};export default function P(){return <div className="pt-24"><ContactSection appointment/></div>;}

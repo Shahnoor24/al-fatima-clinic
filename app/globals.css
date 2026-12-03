@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:auto}body{background:#F7F8F5;color:#343B36;overflow-x:hidden}
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+:focus-visible{outline:2px solid #B69A69;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

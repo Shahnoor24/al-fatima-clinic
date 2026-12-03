@@ -1,0 +1,1 @@
+import ContactSection from "@/components/sections/ContactSection";import LocationSection from "@/components/sections/LocationSection";export const metadata={title:"Contact"};export default function P(){return <div className="pt-24"><ContactSection/><LocationSection/></div>;}

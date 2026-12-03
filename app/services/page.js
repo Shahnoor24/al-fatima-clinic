@@ -1,0 +1,1 @@
+import ServicesSection from "@/components/sections/ServicesSection";export const metadata={title:"Services"};export default function P(){return <div className="pt-24 bg-forest"><ServicesSection/></div>;}

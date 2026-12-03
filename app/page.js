@@ -1,0 +1,2 @@
+import Hero from "@/components/sections/Hero";import AboutSection from "@/components/sections/AboutSection";import ServicesSection from "@/components/sections/ServicesSection";import ReviewsSection from "@/components/sections/ReviewsSection";import LocationSection from "@/components/sections/LocationSection";
+export default function Home(){return <><Hero/><AboutSection/><ServicesSection/><ReviewsSection/><LocationSection/></>;}
